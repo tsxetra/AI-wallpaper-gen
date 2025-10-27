@@ -1,0 +1,7 @@
+{
+  "name": "Wall Muse",
+  "description": "A mobile-first web app for generating and editing unique phone wallpapers. Users describe their desired vibe via text or voice, and the app generates 4 high-quality variations using AI, with options to edit the results.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
